@@ -27,7 +27,7 @@
 
 - 💻 **Tech Stack:** MERN Stack (MongoDB, Express, React.js, Node.js) | PHP | JavaScript (ES6+) | Tailwind CSS | Bootstrap
 - 🛠️ **Tools & Database:** Git & GitHub | VS Code | Postman | MySQL | MongoDB
-- 🎓 **Education:** Pursuing B.Tech CSE (5th Sem) at Marwadi University | Certified Diploma in Computer Engineering
+- 🎓 **Education:** Pursuing B.Tech CSE at Marwadi University | Certified Diploma in Computer Engineering
 - 🎯 **Focus:** Full-Stack MERN Web Apps, E-Commerce Systems, Custom Dynamic Web Interfaces
 - ⚡ **Goal:** Building production-ready scalable applications and exploring modern web architectures
 
