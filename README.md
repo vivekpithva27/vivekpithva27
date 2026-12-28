@@ -60,13 +60,6 @@
 
 ### 📌 Featured Projects
 
-#### 💼 MERN Stack Job Portal
-> Full-Stack Academic Project
-
-- Comprehensive job recruitment platform featuring role-based dashboards for job seekers and recruiters.
-- **Tech Stack:** React.js, Node.js, Express.js, MongoDB, JavaScript, Tailwind CSS.
-- Built with authentication, job posting, application filtering, and RESTful API architecture.
-
 #### ⌚ [WatchHub — E-Commerce Platform](https://github.com/vivekpithva27/watch-store-website.git)
 > Certified Diploma Major Project
 
