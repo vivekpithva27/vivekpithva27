@@ -67,8 +67,6 @@
 - **Tech Stack:** PHP, MySQL, HTML5, CSS3, JavaScript, Bootstrap.
 - Built with dynamic catalog filtering, relational database structure, and responsive UI.
 
-📌 **Featured Projects**
-
 📅 [BookEase — SaaS Appointment & Booking Management Platform](https://github.com/vivekpithva27/BookEase.git)
 
 > Full-Stack SaaS Project
